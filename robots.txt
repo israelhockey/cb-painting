@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /thank-you/
-Sitemap: https://www.cbpaintingtx.com/sitemap.xml
+Sitemap: https://israelhockey.github.io/cb-painting/sitemap.xml

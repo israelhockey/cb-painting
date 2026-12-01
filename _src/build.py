@@ -8,6 +8,7 @@ SVC = {s["slug"]: s for s in SERVICES}
 CTY = {c["slug"]: c for c in CITIES}
 TODAY = date.today().isoformat()
 PREVIEW = True  # set False at launch on the real domain: allows indexing + writes CNAME
+if PREVIEW: BIZ["url"] = "https://israelhockey.github.io/cb-painting"
 PAGES = []  # (path, priority)
 E = html.escape
 
@@ -36,7 +37,11 @@ def head(title, desc, path, R, extra_schema=None, img="cbpaint-01.jpg"):
 <link rel="canonical" href="{canon}">
 <meta property="og:type" content="website"><meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}">
-<meta property="og:image" content="{BIZ['url']}/img/{img}">
+<meta property="og:site_name" content="CB Painting"><meta property="og:locale" content="en_US">
+<meta property="og:image" content="{BIZ['url']}/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CB Painting: painting and staining in Trophy Club and North DFW. Free estimates, 817-668-2727">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{BIZ['url']}/img/og.jpg">
+<link rel="apple-touch-icon" href="{R}img/apple-touch-icon.png">
 <meta name="theme-color" content="#0f2a47">{'<meta name="robots" content="noindex">' if PREVIEW else ""}
 <link rel="icon" href="{R}img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -374,7 +379,7 @@ def sitemap():
 if __name__ == "__main__":
     for x in os.listdir(OUT) if os.path.exists(OUT) else []:
         p = os.path.join(OUT, x)
-        if os.path.isdir(p) and x != "img": shutil.rmtree(p)
+        if os.path.isdir(p) and x not in ("img", ".git", "_src"): shutil.rmtree(p)
     os.makedirs(OUT, exist_ok=True)
     for f in ["styles.css", "main.js", "config.js"]:
         shutil.copy(f"/home/claude/cbp/{f}", OUT)
