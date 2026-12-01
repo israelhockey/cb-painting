@@ -132,3 +132,24 @@ p{margin:0 0 1em}.wrap{max-width:1180px;margin:0 auto;padding:0 20px}.narrow{max
 .ba-list{display:grid;gap:16px}.ba-list img{width:100%;border-radius:12px}
 .gal img{aspect-ratio:16/9}
 .svc-list a,.card-img{position:relative}.tag{position:absolute;top:8px;left:8px;background:rgba(15,42,71,.85);color:#fff;font-style:normal;font-size:.7rem;font-weight:600;padding:3px 8px;border-radius:6px}
+/* v5 centering */
+.btn{white-space:nowrap;text-align:center}
+.hero-btns{align-items:center}
+@media(max-width:600px){
+ .hero-copy,.phero .wrap,.cta-band .wrap>div:first-child{text-align:center}
+ .hero h1,.lede{margin-left:auto;margin-right:auto}
+ .hero-btns,.cta-btns{flex-direction:column;align-items:stretch;width:100%;max-width:360px;margin:0 auto}
+ .hero-btns .btn,.cta-btns .btn{width:100%;flex:none}
+ .cta-band .wrap{flex-direction:column;align-items:center;text-align:center}
+ .h-left,.sec h2,.two-col h2,.two-even h2{text-align:center}
+ .link,.center{display:block;text-align:center}
+ .ftr-grid{text-align:center}.ftr .brand{justify-content:center}.ftr ul.two{columns:1}
+ .contact-card{text-align:center}
+ .lead h3{text-align:center}
+ .crumbs{text-align:center}
+ .about-row>div{text-align:center}
+}
+@media(max-width:960px){.topbar .wrap{justify-content:center}}
+.h-left{text-align:center}
+@media(min-width:961px){.ba-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.gal{justify-content:center}

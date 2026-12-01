@@ -203,10 +203,10 @@ def home():
 <div id="estimate" class="hero-form">{lead_form(R, "home-hero")}</div>
 </div></section>
 <section class="sec"><div class="wrap"><h2 class="h-left">Before &amp; after</h2>
-<div class="ba-list"><img src="img/ba-fence.jpg" alt="Cedar fence before and after staining by CB Painting"><img loading="lazy" src="img/ba-garage-stain.jpg" alt="Wood garage doors before and after staining"><img loading="lazy" src="img/ba-garage-paint.jpg" alt="Garage door before and after painting black"></div></div></section>
+<div class="ba-list"><img src="img/ba-fence.jpg" alt="Cedar fence before and after staining by CB Painting"><img loading="lazy" src="img/ba-garage-stain.jpg" alt="Wood garage doors before and after staining"><img loading="lazy" src="img/ba-garage-paint.jpg" alt="Garage door before and after painting black"></div><p class="center"><a class="link" href="gallery/">See all photos →</a></p></div></section>
 <section class="sec alt"><div class="wrap"><h2 class="h-left">What we do</h2>{svc_list(R)}</div></section>
-<section class="sec"><div class="wrap"><h2 class="h-left">Recent jobs</h2>{gallery_block(R, 6)}<p><a class="link" href="gallery/">See all photos →</a></p></div></section>
-<section class="sec alt"><div class="wrap about-row"><img loading="lazy" src="img/cbpaint-05.jpg" alt="Garage doors before and after staining">
+
+<section class="sec alt"><div class="wrap about-row"><img loading="lazy" src="img/hero.jpg" alt="Painted brick home with black garage doors by CB Painting">
 <div><h2>About Chris</h2><p>CB Painting is Chris Blake's company, based in Trophy Club. He gives the estimate, does the work and walks the finished job with you. Most of his work is fences, garage doors and exteriors in the neighborhoods around Trophy Club, Southlake, Keller and Colleyville.</p>
 <p>Call or text him any day: <a href="tel:{BIZ['phone_e164']}">{BIZ['phone']}</a></p></div></div></section>
 <section class="sec"><div class="wrap"><h2 class="h-left">Areas we cover</h2>{area_chips(R)}</div></section>
